@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rendimiento Academico 2025</title>
+  <link rel="stylesheet" href="https://necolas.github.io/normalize.css/8.0.1/normalize.css">
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    .main-content {
+      padding: 2.5rem;
+    }
+
+    .main-title {
+      font-size: 2.5rem;
+      color: hsl(240, 70%, 40%);
+      margin: 0 0 .75rem;
+    }
+
+    .table-wrapper {
+      display: inline-block;
+      border-radius: .5rem;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, .1);
+    }
+
+    .student-grades-table {
+      border-spacing: 0;
+    }
+
+
+    .student-grades-table__head {
+      background-color: hsl(0, 0%, 15%);
+      color: hsl(0, 0%, 100%);
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+
+    .student-grades-table__heading,
+    .student-grades-table__cell {
+      text-align: center;
+      padding: 1.25rem;
+      border-bottom: 1px solid hsl(0, 0%, 95%);
+    }
+
+    .student-grades-table__heading:first-of-type {
+      text-align: left;
+    }
+
+    .student-grades-table__cell {
+      font-size: 1.25rem;
+    }
+
+    .student-grades-table__body .student-grades-table__row:hover {
+      background-color: hsl(210, 100%, 98%);
+    }
+
+    .student-profile {
+      display: flex;
+      align-items: center;
+      column-gap: .5rem;
+    }
+
+    .student-profile__photo {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+    }
+
+    .student-grades-table__cell--average,
+    .status-indicator {
+      font-weight: 700;
+    }
+
+    .status-indicator__failed {
+      color: hsl(0, 90%, 50%);
+    }
+
+    .status-indicator__passed {
+      color: hsl(120, 80%, 40%);
+    }
+
+    .action-button {
+      font-size: 1.25rem;
+      border: none;
+      padding: 0.75em 1em;
+      border-radius: 1em;
+      cursor: pointer;
+    }
+
+    .action-button__view-details {
+      background-color: hsl(270, 70%, 60%);
+      color: hsl(0, 0%, 100%);
+    }
+
+
+  </style>
+</head>
+<body>
+  <main class="main-content">
+    <h1 class="main-title">Rendimiento Escolar 2025</h1>
+    <div class="table-wrapper">
+    <table class="student-grades-table">
+      <thead class="student-grades-table__head">
+        <tr class="student-grades-table__row">
+          <th class="student-grades-table__heading">Estudiante</th>
+          <th class="student-grades-table__heading">Programacion</th>
+          <th class="student-grades-table__heading">Algoritmos</th>
+          <th class="student-grades-table__heading">Idiomas</th>
+          <th class="student-grades-table__heading">Promedio</th>
+          <th class="student-grades-table__heading">Estado</th>
+          <th class="student-grades-table__heading">Acciones</th>
+        </tr>
+      </thead>
+      <tbody class="student-grades-table__body">
+        <tr class="student-grades-table__row">
+          <td class="student-grades-table__cell">
+            <div class="student-profile">
+              <img src="https://i.pravatar.cc/40?img=5" alt="Foto de Andrea Castillo" class="student-profile__photo">
+              <span class="student-profile__name">Andrea Castillo</span>
+            </div>
+          </td>
+          <td class="student-grades-table__cell student-grades-table__cell--grade">72</td>
+          <td class="student-grades-table__cell student-grades-table__cell--grade">80</td>
+          <td class="student-grades-table__cell student-grades-table__cell--grade">50</td>
+          <td class="student-grades-table__cell student-grades-table__cell--average">67.33</td>
+          <td class="student-grades-table__cell student-grades-table__cell--current-status"><span class="status-indicator status-indicator__failed">Reprobado</span></td>
+          <td class="student-grades-table__cell student-grades-table__cell--action-button"><button class="action-button action-button__view-details">Ver detalles</button></td>
+        </tr>
+        <tr class="student-grades-table__row">
+          <td class="student-grades-table__cell">
+            <div class="student-profile">
+              <img src="https://i.pravatar.cc/40?img=8" alt="Foto de Daniel Ortega" class="student-profile__photo">
+              <span class="student-profile__name">Daniel Ortega</span>
+            </div>
+          </td>
+          <td class="student-grades-table__cell student-grades-table__cell--grade">90</td>
+          <td class="student-grades-table__cell student-grades-table__cell--grade">75</td>
+          <td class="student-grades-table__cell student-grades-table__cell--grade">60</td>
+          <td class="student-grades-table__cell student-grades-table__cell--average">75</td>
+          <td class="student-grades-table__cell student-grades-table__cell--current-status"><span class="status-indicator status-indicator__passed">Aprobado</span></td>
+          <td class="student-grades-table__cell student-grades-table__cell--action-button"><button class="action-button action-button__view-details">Ver detalles</button></td>
+        </tr>
+        <tr class="student-grades-table__row">
+          <td class="student-grades-table__cell">
+            <div class="student-profile">
+              <img src="https://i.pravatar.cc/40?img=11" alt="Foto de Carlos Mendez" class="student-profile__photo">
+              <span class="student-profile__name">Carlos Mendez</span>
+            </div>
+          </td>
+          <td class="student-grades-table__cell student-grades-table__cell--grade">80</td>
+          <td class="student-grades-table__cell student-grades-table__cell--grade">68</td>
+          <td class="student-grades-table__cell student-grades-table__cell--grade">60</td>
+          <td class="student-grades-table__cell student-grades-table__cell--average">69.33</td>
+          <td class="student-grades-table__cell student-grades-table__cell--current-status"><span class="status-indicator status-indicator__failed">Aprobado</span></td>
+          <td class="student-grades-table__cell student-grades-table__cell--action-button"><button class="action-button action-button__view-details">Ver detalles</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  </main>
+</body>
+</html>
