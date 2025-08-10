@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Horario Escolar</title>
+  <link rel="stylesheet" href="https://necolas.github.io/normalize.css/8.0.1/normalize.css">
+  <link rel="stylesheet" href="/css/navbar.css">
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    .main-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .main-title {
+      font-size: 2.5rem;
+      color: hsl(0, 0%, 20%);
+      margin-bottom: .75rem;
+    }
+
+    .table-wrapper {
+      display: inline-block;
+      overflow: hidden;
+      border-radius: 0.75rem;
+      box-shadow: 0 1px 5px hsl(0, 0%, 90%);
+    }
+
+    .school-schedule {
+      border-collapse: collapse;
+    }
+
+    .school-schedule__head {
+      background-color: hsl(200, 90%, 30%);
+      color: hsl(0, 0%, 100%);
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+
+    .school-schedule__heading,
+    .school-schedule__cell {
+      padding: 1.25rem;
+      text-align: center;
+    }
+
+    .school-schedule__cell {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: hsl(0, 0%, 15%);
+      border: 2px solid hsl(0, 0%, 95%);
+      margin: 0 auto;
+    }
+
+    .school-schedule__cell--free-time {
+      color: hsl(0, 0%, 50%);
+      font-size: 1rem;
+      font-style: italic;
+    }
+
+    .class-info {
+      background-color: hsl(200, 50%, 90%);
+      display: flex;
+      flex-direction: column;
+      row-gap: .5rem;
+      padding: 1.25rem;
+      border-radius: 1.25rem;
+    }
+
+    .class-info__subject {
+      font-size: 1.25rem;
+      color: hsl(0, 0%, 15%);
+    }
+
+    .class-info__teacher {
+      font-size: 1rem;
+      color: hsl(0, 0, 25%);
+    }
+
+    .class-info__area {
+      font-size: .75rem;
+      color: hsl(0, 0, 50%);
+    }
+
+    .class-info__resources {
+      font-size: .75rem;
+    }
+
+    .class-info__view-details {
+      background-color: hsl(330, 90%, 40%);
+      color: hsl(0, 0%, 100%);
+      font-size: 1rem;
+      font-weight: 700;
+      border: none;
+      padding: 0.75em 1em;
+      border-radius: 1rem;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <header id="main-header" class="main-header"></header>
+  <main class="main-content">
+    <h1 class="main-title">Horario Escolar</h1>
+    <div class="table-wrapper">
+      <table class="school-schedule">
+        <thead class="school-schedule__head">
+          <tr class="school-schedule__row">
+            <th class="school-schedule__heading">Hora</th>
+            <th class="school-schedule__heading">Lunes</th>
+            <th class="school-schedule__heading">Martes</th>
+            <th class="school-schedule__heading">Miercoles</th>
+            <th class="school-schedule__heading">Jueves</th>
+            <th class="school-schedule__heading">Viernes</th>
+          </tr>
+        </thead>
+        <tbody class="school-schedule__body">
+          <tr class="school-schedule__row">
+            <td class="school-schedule__cell">09:00 - 10:00</td>
+            <td class="school-schedule__cell">
+              <div class="class-info">
+                <span class="class-info__subject">Algoritmos</span>
+                <span class="class-info__teacher">Mr. Aranda</span>
+                <span class="class-info__area">Lab 3</span>
+                <a href="#" class="class-info__resources">Github Repo</a>
+                <button class="class-info__view-details">Ver Detalles</button></div>
+            </td>
+            <td class="school-schedule__cell school-schedule__cell--free-time">No hay clase</td>
+            <td class="school-schedule__cell">
+              <div class="class-info">
+                <span class="class-info__subject">Redes</span>
+                <span class="class-info__teacher">Ms. Garcia</span>
+                <span class="class-info__area">Salon 3</span>
+                <a href="#" class="class-info__resources">Notas</a>
+                <button class="class-info__view-details">Ver Detalles</button></div>
+            </td>
+            <td class="school-schedule__cell school-schedule__cell--free-time">No hay clase</td>
+            <td class="school-schedule__cell">
+              <div class="class-info">
+                <span class="class-info__subject">idiomas</span>
+                <span class="class-info__teacher">Mr. orozco</span>
+                <span class="class-info__area">Sala P2</span>
+                <a href="#" class="class-info__resources">Ejercicios</a>
+                <button class="class-info__view-details">Ver Detalles</button></div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+  <script src="/js/navbar.js"></script>
+</body>
+</html>
